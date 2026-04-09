@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Digital</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #eef2f7;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #0d3c84;
+            color: white;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-area img {
+            width: 50px;
+            margin-right: 15px;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section */
+        .container {
+            padding: 50px;
+        }
+
+        .title {
+            color: #1e5bb8;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            width: 300px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        /* Warna tiap card */
+        .purple { border-top: 5px solid #6c5ce7; }
+        .red { border-top: 5px solid #e74c3c; }
+        .blue { border-top: 5px solid #00a8cc; }
+
+        .btn-purple { background: #6c5ce7; }
+        .btn-red { background: #e74c3c; }
+        .btn-blue { background: #00a8cc; }
+
+        .cards {
+    display: flex;
+    justify-content: center; /* INI YANG BIKIN CENTER */
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo-area">
+            <img src="logo.png" alt="Logo">
+            <h3>TVRI KALSEL</h3>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a href="#">Data Digital</a>
+            <a href="#">Pendataan Program</a>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="container">
+        <h1 class="title">DATA DIGITAL</h1>
+        <p class="subtitle">Akses portal digital terintegrasi TVRI KALSEL.</p>
+
+        <div class="cards">
+
+            <!-- Card 1 -->
+            <div class="card purple">
+                <h3>PORTAL BERITA</h3>
+                <p>Pusat integrasi data digital peralatan dan laporan berita.</p>
+                <a href="#" class="btn btn-purple">Buka Portal Berita</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card red">
+                <h3>PORTAL PROGRAM</h3>
+                <p>Laporan digital realisasi produksi program tahun 2025.</p>
+                <a href="#" class="btn btn-red">Buka Portal Program</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card blue">
+                <h3>PORTAL MEDIA BARU</h3>
+                <p>Monitoring realisasi produksi konten media baru.</p>
+                <a href="#" class="btn btn-blue">Buka Portal KMB</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
